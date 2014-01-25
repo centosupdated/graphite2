@@ -1,6 +1,6 @@
 Name:           graphite2
 Version:        1.2.2
-Release:        3%{?dist}
+Release:        5%{?dist}
 Summary:        Font rendering capabilities for complex non-Roman writing systems
 Group:          Development/Tools
 
@@ -73,6 +73,12 @@ ctest
 %{_libdir}/pkgconfig/graphite2.pc
 
 %changelog
+* Fri Jan 24 2014 Daniel Mach <dmach@redhat.com> - 1.2.2-5
+- Mass rebuild 2014-01-24
+
+* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 1.2.2-4
+- Mass rebuild 2013-12-27
+
 * Mon Jun 24 2013 Caolán McNamara <caolanm@redhat.com> - 1.2.2-3
 - clarify licenses
 
